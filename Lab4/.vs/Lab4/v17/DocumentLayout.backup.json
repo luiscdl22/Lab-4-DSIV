@@ -1,0 +1,74 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Carlos\\source\\repos\\Lab4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E69631AB-F36C-48A0-98E2-F6044140B156}|Lab4\\Lab4.csproj|c:\\users\\carlos\\source\\repos\\lab4\\lab4\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E69631AB-F36C-48A0-98E2-F6044140B156}|Lab4\\Lab4.csproj|solutionrelative:lab4\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E69631AB-F36C-48A0-98E2-F6044140B156}|Lab4\\Lab4.csproj|c:\\users\\carlos\\source\\repos\\lab4\\lab4\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E69631AB-F36C-48A0-98E2-F6044140B156}|Lab4\\Lab4.csproj|solutionrelative:lab4\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E69631AB-F36C-48A0-98E2-F6044140B156}|Lab4\\Lab4.csproj|c:\\users\\carlos\\source\\repos\\lab4\\lab4\\registroexcepciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E69631AB-F36C-48A0-98E2-F6044140B156}|Lab4\\Lab4.csproj|solutionrelative:lab4\\registroexcepciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RegistroExcepciones.cs",
+              "DocumentMoniker": "C:\\Users\\Carlos\\source\\repos\\Lab4\\Lab4\\RegistroExcepciones.cs",
+              "RelativeDocumentMoniker": "Lab4\\RegistroExcepciones.cs",
+              "ToolTip": "C:\\Users\\Carlos\\source\\repos\\Lab4\\Lab4\\RegistroExcepciones.cs*",
+              "RelativeToolTip": "Lab4\\RegistroExcepciones.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T02:35:47.699Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Carlos\\source\\repos\\Lab4\\Lab4\\Form1.cs",
+              "RelativeDocumentMoniker": "Lab4\\Form1.cs",
+              "ToolTip": "C:\\Users\\Carlos\\source\\repos\\Lab4\\Lab4\\Form1.cs*",
+              "RelativeToolTip": "Lab4\\Form1.cs*",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAwwGIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T02:34:15.765Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Carlos\\source\\repos\\Lab4\\Lab4\\Form1.cs",
+              "RelativeDocumentMoniker": "Lab4\\Form1.cs",
+              "ToolTip": "C:\\Users\\Carlos\\source\\repos\\Lab4\\Lab4\\Form1.cs [Dise\u00F1o]*",
+              "RelativeToolTip": "Lab4\\Form1.cs [Dise\u00F1o]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T02:20:17.276Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
